@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+
+    <title>3</title>
+</head>
+<body>
+<script src="game.js">
+
+</script>
+<div id="gamebar" class="gamebar">
+    <h2></h2>
+    <input id="player_name">
+    <button onclick="start()" id="startgamebtn" class="startgamebtn" disabled>Начать игру!</button>
+    <p>
+        <h5>время:<p id="time"></p></h5>
+        <h5>монетки:<p id="money"></p></h5>
+        <h5>топливо:<p id="fuel"></p></h5>
+        <h5>количество HP:<p id="player_HP"></p></h5>
+
+
+    </p>
+
+</div>
+
+
+<canvas class="gamefield" id="gamefield">
+    <div id="player">
+    </div>
+
+</canvas>
+</body>
+</html>

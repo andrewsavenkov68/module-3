@@ -1,0 +1,30 @@
+.visible {
+    visibility:none;
+}
+
+.startgamebtn{
+    background: white;
+    color: black;
+    border-radius: 10px;
+}
+
+body{
+    background: black;
+}
+
+.gamebar{
+    color: white;
+    text-align: center;
+
+}
+
+
+.gamefield{
+    background: white;
+    height: 600px;
+    width: 800px;
+    position: relative;
+    top: 20px;
+    left: 540px;
+}
+
